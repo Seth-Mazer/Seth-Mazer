@@ -1,7 +1,7 @@
 
 
 <h1 align="center">Hello, Im Seth </h1>
-<h3 align="center">Freshman @ Middlesex College</h2>
+<h3 align="center">Sophomore @ Middlesex College</h2>
 
 
 - I’m currently learning **Machine Learning**
