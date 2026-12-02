@@ -1,14 +1,14 @@
 
 
 <h1 align="center">Hello, Im Seth </h1>
-<h3 align="center">Sophomore @ Middlesex College</h2>
+<h3 align="center">Sophomore @ New York University</h2>
 
 
 - I’m currently learning **Machine Learning**
 
-- My major is **Computer Engineering**
+- My major is **Mathematics + Computer Science**
 
-- You can reach me at **sethmazer0@gmail.com**
+- You can reach me at **sethmazer@nyu.edu**
 
 
 ###
